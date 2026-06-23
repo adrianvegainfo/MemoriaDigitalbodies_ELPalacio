@@ -93,6 +93,89 @@ body.print-document {
   color: var(--print-orange);
 }
 
+.print-digital-access {
+  break-before: page;
+  min-height: 170mm;
+  padding-top: 10mm;
+  border-top: .35mm solid #111;
+  page: v04-horizontal;
+}
+
+.print-digital-access .kicker {
+  margin: 0 0 5mm;
+  color: var(--print-orange);
+  font-family: var(--mono);
+  font-size: 7.2pt;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+
+.print-digital-access h2 {
+  max-width: 190mm;
+  margin: 0 0 5mm;
+  font-family: var(--serif);
+  font-size: 28pt;
+  font-weight: 400;
+  line-height: 1.02;
+}
+
+.print-digital-access > p {
+  max-width: 175mm;
+  margin: 0 0 12mm;
+  font-family: var(--serif);
+  font-size: 13pt;
+  line-height: 1.22;
+}
+
+.print-qr-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12mm;
+  max-width: 205mm;
+}
+
+.print-qr-card {
+  display: grid;
+  grid-template-columns: 36mm minmax(0, 1fr);
+  gap: 7mm;
+  align-items: center;
+  padding: 7mm;
+  border: .25mm solid #111;
+  background: #fff;
+}
+
+.print-qr-card img {
+  width: 36mm;
+  height: 36mm;
+}
+
+.print-qr-card h3 {
+  margin: 0 0 2mm;
+  font-family: var(--serif);
+  font-size: 15pt;
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.print-qr-card a {
+  color: #111;
+  font-family: var(--mono);
+  font-size: 7.2pt;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.print-download-cta {
+  display: inline-block;
+  margin-top: 10mm;
+  padding: 3mm 4mm;
+  border: .25mm solid #111;
+  color: #111;
+  font-family: var(--mono);
+  font-size: 8pt;
+  text-transform: uppercase;
+}
+
 .print-cover,
 .print-toc,
 .print-theme {

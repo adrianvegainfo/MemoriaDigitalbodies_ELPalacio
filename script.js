@@ -288,6 +288,7 @@
   }
 
   function prepareInlinePhotoEditor() {
+    return;
     if (!pageMatch) return;
     var headerNav = document.querySelector(".site-header .top-nav");
     var questions = Array.prototype.slice.call(document.querySelectorAll(".qa-block.compact:not(.note)"));
@@ -303,9 +304,9 @@
     var pickerMode = "add";
     var archivePhotos = [];
 
-    editButton.className = "inline-photo-edit-toggle";
+    editButton.className = "public-disabled-control";
     editButton.type = "button";
-    editButton.textContent = "EDITAR IMAGENES";
+    editButton.textContent = "";
     headerNav.appendChild(editButton);
 
     picker.className = "inline-photo-picker";
@@ -323,7 +324,7 @@
     document.body.appendChild(uploadInput);
 
     var archiveScript = document.createElement("script");
-    archiveScript.src = "../tools/selector-data.js";
+    archiveScript.src = "";
     archiveScript.onload = function () {
       var themeData = window.PHOTO_SELECTOR_DATA && window.PHOTO_SELECTOR_DATA.themes.find(function (theme) {
         return theme.number === themeNumber;
@@ -461,15 +462,15 @@
 
     function enableEditor() {
       editorMode = true;
-      document.body.classList.add("inline-photo-editing");
-      editButton.textContent = "CERRAR EDICION";
+      document.body.classList.add("public-disabled-state");
+        editButton.textContent = "";
       addEditorControls();
     }
 
     editButton.addEventListener("click", function () {
       if (editorMode) {
-        document.body.classList.remove("inline-photo-editing");
-        editButton.textContent = "EDITAR IMAGENES";
+        document.body.classList.remove("public-disabled-state");
+        editButton.textContent = "";
         editorMode = false;
       } else {
         enableEditor();
@@ -515,7 +516,7 @@
     });
 
     if (sessionStorage.getItem("digital-bodies-inline-editor") === themeNumber ||
-        new URLSearchParams(window.location.search).has("edit-images")) {
+        new URLSearchParams(window.location.search).has("public-disabled")) {
       sessionStorage.removeItem("digital-bodies-inline-editor");
       enableEditor();
     }
@@ -662,7 +663,7 @@
   photoPreviewReady.then(function () {
     prepareImageTraces();
     distributePhotosThroughQuestions();
-    prepareInlinePhotoEditor();
+    /* Public version: photo editing is disabled. */
   });
   prepareHeroSignal();
   prepareTimecode();
