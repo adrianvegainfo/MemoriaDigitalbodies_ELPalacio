@@ -1,0 +1,60 @@
+@page v04-horizontal-tema07 {
+  size: 297mm 210mm;
+  margin: 14mm 15mm 13mm;
+
+  @top-left {
+    color: #666;
+    content: "TEMA 07 / V04 HORIZONTAL";
+    font-family: "Courier New", Consolas, monospace;
+    font-size: 7pt;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+  }
+
+  @top-right {
+    color: #666;
+    content: "DIGITAL BODIES / ECHO & DELAY";
+    font-family: "Courier New", Consolas, monospace;
+    font-size: 7pt;
+    letter-spacing: .04em;
+  }
+
+  @bottom-center {
+    color: #666;
+    content: counter(page, decimal-leading-zero);
+    font-family: "Courier New", Consolas, monospace;
+    font-size: 7pt;
+  }
+}
+
+@page v04-horizontal-tema07:first {
+  @top-left { content: "TEMA 07 / V04 HORIZONTAL"; }
+  @top-right { content: "DIGITAL BODIES / ECHO & DELAY"; }
+  @bottom-center { content: counter(page, decimal-leading-zero); }
+}
+
+.print-theme-horizontal-07 {
+  page: v04-horizontal-tema07;
+}
+
+.print-theme-horizontal-07 .landscape-columns .qa-block.compact {
+  padding-bottom: 3.05mm;
+}
+
+.print-theme-horizontal-07 .landscape-columns .qa-block.compact h3 {
+  margin-bottom: 1.5mm;
+}
+
+.print-theme-horizontal-07 .landscape-columns .qa-block.compact .body-text {
+  font-size: 8.1pt;
+  line-height: 1.34;
+}
+
+.print-theme-horizontal-07 .landscape-columns .qa-block.compact .body-text p {
+  margin-bottom: 1.3mm;
+}
+
+.print-theme-horizontal-07 #preguntas-vivas-y-metodologia-abierta > section.qa-block.compact:nth-of-type(6) {
+  -webkit-column-break-before: always;
+  break-before: column;
+}

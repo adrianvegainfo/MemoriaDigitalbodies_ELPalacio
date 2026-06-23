@@ -1,0 +1,17 @@
+.print-v04-complete .print-theme-horizontal {
+  break-before: page;
+}
+
+.print-v04-complete main > .print-theme-horizontal:first-child {
+  break-before: auto;
+}
+
+.print-v04-complete .print-theme-horizontal > .lead:last-of-type {
+  margin-bottom: 6mm;
+}
+
+@media screen {
+  .print-v04-complete .print-theme-horizontal {
+    margin-bottom: 28px;
+  }
+}

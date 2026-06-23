@@ -1,0 +1,38 @@
+@page v04-horizontal-tema02 {
+  size: 297mm 210mm;
+  margin: 14mm 15mm 13mm;
+
+  @top-left {
+    color: #666;
+    content: "TEMA 02 / V04 HORIZONTAL";
+    font-family: "Courier New", Consolas, monospace;
+    font-size: 7pt;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+  }
+
+  @top-right {
+    color: #666;
+    content: "DIGITAL BODIES / ECHO & DELAY";
+    font-family: "Courier New", Consolas, monospace;
+    font-size: 7pt;
+    letter-spacing: .04em;
+  }
+
+  @bottom-center {
+    color: #666;
+    content: counter(page, decimal-leading-zero);
+    font-family: "Courier New", Consolas, monospace;
+    font-size: 7pt;
+  }
+}
+
+@page v04-horizontal-tema02:first {
+  @top-left { content: "TEMA 02 / V04 HORIZONTAL"; }
+  @top-right { content: "DIGITAL BODIES / ECHO & DELAY"; }
+  @bottom-center { content: counter(page, decimal-leading-zero); }
+}
+
+.print-theme-horizontal-02 {
+  page: v04-horizontal-tema02;
+}

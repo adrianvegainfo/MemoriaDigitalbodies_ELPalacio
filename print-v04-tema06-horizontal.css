@@ -1,0 +1,60 @@
+@page v04-horizontal-tema06 {
+  size: 297mm 210mm;
+  margin: 14mm 15mm 13mm;
+
+  @top-left {
+    color: #666;
+    content: "TEMA 06 / V04 HORIZONTAL";
+    font-family: "Courier New", Consolas, monospace;
+    font-size: 7pt;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+  }
+
+  @top-right {
+    color: #666;
+    content: "DIGITAL BODIES / ECHO & DELAY";
+    font-family: "Courier New", Consolas, monospace;
+    font-size: 7pt;
+    letter-spacing: .04em;
+  }
+
+  @bottom-center {
+    color: #666;
+    content: counter(page, decimal-leading-zero);
+    font-family: "Courier New", Consolas, monospace;
+    font-size: 7pt;
+  }
+}
+
+@page v04-horizontal-tema06:first {
+  @top-left { content: "TEMA 06 / V04 HORIZONTAL"; }
+  @top-right { content: "DIGITAL BODIES / ECHO & DELAY"; }
+  @bottom-center { content: counter(page, decimal-leading-zero); }
+}
+
+.print-theme-horizontal-06 {
+  page: v04-horizontal-tema06;
+}
+
+.print-theme-horizontal-06 .landscape-columns .qa-block.compact {
+  padding-bottom: 3.1mm;
+}
+
+.print-theme-horizontal-06 .landscape-columns .qa-block.compact h3 {
+  margin-bottom: 1.55mm;
+}
+
+.print-theme-horizontal-06 .landscape-columns .qa-block.compact .body-text {
+  font-size: 8.15pt;
+  line-height: 1.35;
+}
+
+.print-theme-horizontal-06 .landscape-columns .qa-block.compact .body-text p {
+  margin-bottom: 1.35mm;
+}
+
+.print-theme-horizontal-06 #lo-que-falta-mirar > section.qa-block.compact:nth-of-type(4) {
+  -webkit-column-break-before: always;
+  break-before: column;
+}
